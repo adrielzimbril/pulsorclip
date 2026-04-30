@@ -15,6 +15,7 @@ import { MediaCard } from "./clip/media-card";
 import { SupportedPlatformsModal } from "./clip/supported-platforms-modal";
 import type { ClipCard } from "./clip/types";
 import { SiteHeader } from "./site/site-header";
+import { SiteFooter } from "./site/site-footer";
 import { VideoPlayerModal } from "./clip/video-player-modal";
 import { externalLinks } from "@/lib/external-links";
 
@@ -1535,6 +1536,7 @@ export function ClipWorkbench({
           </div>
         </div>
       )}
+      <SiteFooter locale={locale} />
     </main>
   );
 }

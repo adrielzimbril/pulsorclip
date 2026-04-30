@@ -42,6 +42,27 @@ export function SiteFooter({ locale }: { locale: AppLocale }) {
           </div>
         </div>
       </div>
+
+      <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-line pt-8">
+        <a className="opacity-70 transition hover:opacity-100" href="https://twelve.tools" rel="noreferrer" target="_blank">
+          <img
+            alt={t(locale, "featuredOnTwelveTools")}
+            className="h-9 w-auto invert dark:invert-0"
+            height="54"
+            src="https://twelve.tools/badge0-white.svg"
+            width="200"
+          />
+        </a>
+        <a className="opacity-70 transition hover:opacity-100" href="https://wired.business" rel="noreferrer" target="_blank">
+          <img
+            alt={t(locale, "featuredOnWiredBusiness")}
+            className="h-9 w-auto invert dark:invert-0"
+            height="54"
+            src="https://wired.business/badge0-white.svg"
+            width="200"
+          />
+        </a>
+      </div>
     </footer>
   );
 }
